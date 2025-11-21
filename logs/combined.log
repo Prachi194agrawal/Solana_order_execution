@@ -1,0 +1,105 @@
+{"level":"info","message":"Queue event listeners configured","service":"solana-order-engine","timestamp":"2025-11-20 12:36:18"}
+{"level":"info","message":"🚀 Server running on http://localhost:3000","service":"solana-order-engine","timestamp":"2025-11-20 12:36:18"}
+{"level":"info","message":"📊 Health check: http://localhost:3000/health","service":"solana-order-engine","timestamp":"2025-11-20 12:36:18"}
+{"level":"info","message":"📡 WebSocket: ws://localhost:3000/api/orders/:orderId/stream","service":"solana-order-engine","timestamp":"2025-11-20 12:36:18"}
+{"level":"info","message":"Queue event listeners configured","service":"solana-order-engine","timestamp":"2025-11-20 12:36:43"}
+{"level":"info","message":"🚀 Server running on http://localhost:3000","service":"solana-order-engine","timestamp":"2025-11-20 12:36:43"}
+{"level":"info","message":"📊 Health check: http://localhost:3000/health","service":"solana-order-engine","timestamp":"2025-11-20 12:36:43"}
+{"level":"info","message":"📡 WebSocket: ws://localhost:3000/api/orders/:orderId/stream","service":"solana-order-engine","timestamp":"2025-11-20 12:36:43"}
+{"level":"info","message":"Queue event listeners configured","service":"solana-order-engine","timestamp":"2025-11-20 12:36:48"}
+{"level":"info","message":"🚀 Server running on http://localhost:3000","service":"solana-order-engine","timestamp":"2025-11-20 12:36:48"}
+{"level":"info","message":"📊 Health check: http://localhost:3000/health","service":"solana-order-engine","timestamp":"2025-11-20 12:36:48"}
+{"level":"info","message":"📡 WebSocket: ws://localhost:3000/api/orders/:orderId/stream","service":"solana-order-engine","timestamp":"2025-11-20 12:36:48"}
+{"level":"info","message":"Queue event listeners configured","service":"solana-order-engine","timestamp":"2025-11-20 12:37:28"}
+{"level":"info","message":"🚀 Server running on http://localhost:3000","service":"solana-order-engine","timestamp":"2025-11-20 12:37:28"}
+{"level":"info","message":"📊 Health check: http://localhost:3000/health","service":"solana-order-engine","timestamp":"2025-11-20 12:37:28"}
+{"level":"info","message":"📡 WebSocket: ws://localhost:3000/api/orders/:orderId/stream","service":"solana-order-engine","timestamp":"2025-11-20 12:37:28"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully...","service":"solana-order-engine","timestamp":"2025-11-20 12:37:36"}
+{"level":"info","message":"Queue event listeners configured","service":"solana-order-engine","timestamp":"2025-11-20 12:39:59"}
+{"level":"info","message":"🚀 Server running on http://localhost:3000","service":"solana-order-engine","timestamp":"2025-11-20 12:40:00"}
+{"level":"info","message":"📊 Health check: http://localhost:3000/health","service":"solana-order-engine","timestamp":"2025-11-20 12:40:00"}
+{"level":"info","message":"📡 WebSocket: ws://localhost:3000/api/orders/:orderId/stream","service":"solana-order-engine","timestamp":"2025-11-20 12:40:00"}
+{"level":"info","message":"🔍 DEX Routing: SOL -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-20 23:29:59"}
+{"level":"info","message":"📊 Best route: METEORA - Output: 18094.243246 USDC (0.20% improvement)","service":"solana-order-engine","timestamp":"2025-11-20 23:29:59"}
+{"level":"info","message":"🔍 DEX Routing: INVALID -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-20 23:29:59"}
+{"level":"info","message":"📊 Best route: METEORA - Output: 5802.272668 USDC (25.28% improvement)","service":"solana-order-engine","timestamp":"2025-11-20 23:29:59"}
+{"level":"info","message":"🔍 DEX Routing: SOL -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-20 23:43:19"}
+{"level":"info","message":"📊 Best route: METEORA - Output: 18133.719076 USDC (0.56% improvement)","service":"solana-order-engine","timestamp":"2025-11-20 23:43:20"}
+{"level":"info","message":"🔍 DEX Routing: INVALID -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-20 23:43:20"}
+{"level":"info","message":"📊 Best route: RAYDIUM - Output: 4042.521388 USDC (803.64% improvement)","service":"solana-order-engine","timestamp":"2025-11-20 23:43:20"}
+{"level":"info","message":"🔍 DEX Routing: SOL -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-20 23:44:23"}
+{"level":"info","message":"📊 Best route: METEORA - Output: 18062.364228 USDC (0.48% improvement)","service":"solana-order-engine","timestamp":"2025-11-20 23:44:23"}
+{"level":"info","message":"🔍 DEX Routing: INVALID -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-20 23:44:23"}
+{"level":"info","message":"📊 Best route: RAYDIUM - Output: 8240.222834 USDC (1773.62% improvement)","service":"solana-order-engine","timestamp":"2025-11-20 23:44:23"}
+{"level":"info","message":"🔍 DEX Routing: SOL -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-20 23:52:48"}
+{"level":"info","message":"📊 Best route: RAYDIUM - Output: 18067.146047 USDC (0.78% improvement)","service":"solana-order-engine","timestamp":"2025-11-20 23:52:48"}
+{"level":"info","message":"🔍 DEX Routing: INVALID -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-20 23:52:48"}
+{"level":"info","message":"📊 Best route: METEORA - Output: 8528.226679 USDC (58.45% improvement)","service":"solana-order-engine","timestamp":"2025-11-20 23:52:48"}
+{"level":"info","message":"🔍 DEX Routing: SOL -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-20 23:55:45"}
+{"level":"info","message":"📊 Best route: RAYDIUM - Output: 17982.077224 USDC (0.07% improvement)","service":"solana-order-engine","timestamp":"2025-11-20 23:55:45"}
+{"level":"info","message":"🔍 DEX Routing: INVALID -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-20 23:55:45"}
+{"level":"info","message":"📊 Best route: METEORA - Output: 6492.387818 USDC (757.57% improvement)","service":"solana-order-engine","timestamp":"2025-11-20 23:55:46"}
+{"level":"info","message":"🔍 DEX Routing: SOL -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-20 23:57:18"}
+{"level":"info","message":"📊 Best route: METEORA - Output: 18132.254649 USDC (0.54% improvement)","service":"solana-order-engine","timestamp":"2025-11-20 23:57:18"}
+{"level":"info","message":"🔍 DEX Routing: INVALID -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-20 23:57:18"}
+{"level":"info","message":"📊 Best route: METEORA - Output: 4815.893244 USDC (205.13% improvement)","service":"solana-order-engine","timestamp":"2025-11-20 23:57:18"}
+{"amountIn":"1.0","level":"info","message":"📝 Order created: 3f384019-743c-4c0d-8f53-2f22725186c1","orderId":"3f384019-743c-4c0d-8f53-2f22725186c1","service":"solana-order-engine","side":"buy","timestamp":"2025-11-20 23:59:47","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"level":"info","message":"🔍 DEX Routing: SOL -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-20 23:59:47"}
+{"level":"info","message":"📊 Best route: METEORA - Output: 18137.650211 USDC (0.33% improvement)","service":"solana-order-engine","timestamp":"2025-11-20 23:59:47"}
+{"level":"info","message":"🔍 DEX Routing: INVALID -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-20 23:59:47"}
+{"level":"info","message":"📊 Best route: RAYDIUM - Output: 9082.585193 USDC (95.53% improvement)","service":"solana-order-engine","timestamp":"2025-11-20 23:59:47"}
+{"amountIn":"1.0","level":"info","message":"📝 Order created: 76a205f8-a334-40d9-aa24-ac0780f4e7b4","orderId":"76a205f8-a334-40d9-aa24-ac0780f4e7b4","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:10:25","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"level":"info","message":"🔍 DEX Routing: SOL -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-21 00:10:25"}
+{"level":"info","message":"📊 Best route: RAYDIUM - Output: 18047.520799 USDC (0.62% improvement)","service":"solana-order-engine","timestamp":"2025-11-21 00:10:26"}
+{"level":"info","message":"🔍 DEX Routing: INVALID -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-21 00:10:26"}
+{"level":"info","message":"📊 Best route: RAYDIUM - Output: 4785.494021 USDC (14.64% improvement)","service":"solana-order-engine","timestamp":"2025-11-21 00:10:26"}
+{"level":"info","message":"🔍 DEX Routing: SOL -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-21 00:24:54"}
+{"amountIn":"1.0","level":"info","message":"📝 Order created: 430bdaf2-6a4f-4441-8e66-ba5e07d65150","orderId":"430bdaf2-6a4f-4441-8e66-ba5e07d65150","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:24:54","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"level":"info","message":"📊 Best route: RAYDIUM - Output: 18093.267279 USDC (0.55% improvement)","service":"solana-order-engine","timestamp":"2025-11-21 00:24:54"}
+{"level":"info","message":"🔍 DEX Routing: INVALID -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-21 00:24:54"}
+{"level":"info","message":"📊 Best route: METEORA - Output: 3481.151412 USDC (334.84% improvement)","service":"solana-order-engine","timestamp":"2025-11-21 00:24:54"}
+{"amountIn":"1.0","level":"info","message":"📝 Order created: 32095f25-0037-4435-8e8b-fbde4fd93957","orderId":"32095f25-0037-4435-8e8b-fbde4fd93957","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:31:15","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"level":"info","message":"🔍 DEX Routing: SOL -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-21 00:31:16"}
+{"level":"info","message":"📊 Best route: RAYDIUM - Output: 18047.456446 USDC (0.50% improvement)","service":"solana-order-engine","timestamp":"2025-11-21 00:31:16"}
+{"level":"info","message":"🔍 DEX Routing: INVALID -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-21 00:31:16"}
+{"level":"info","message":"📊 Best route: RAYDIUM - Output: 6304.251683 USDC (43.80% improvement)","service":"solana-order-engine","timestamp":"2025-11-21 00:31:16"}
+{"amountIn":"1.0","level":"info","message":"📝 Order created: f92c9d26-c9ea-4c5f-858d-796c73839c45","orderId":"f92c9d26-c9ea-4c5f-858d-796c73839c45","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:35:07","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"level":"info","message":"🔍 DEX Routing: SOL -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-21 00:35:08"}
+{"level":"info","message":"📊 Best route: METEORA - Output: 18087.658200 USDC (0.31% improvement)","service":"solana-order-engine","timestamp":"2025-11-21 00:35:09"}
+{"level":"info","message":"🔍 DEX Routing: INVALID -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-21 00:35:09"}
+{"level":"info","message":"🔄 Executing RAYDIUM swap for order o1","service":"solana-order-engine","timestamp":"2025-11-21 00:35:09"}
+{"level":"info","message":"📊 Best route: RAYDIUM - Output: 6555.570607 USDC (8945.52% improvement)","service":"solana-order-engine","timestamp":"2025-11-21 00:35:09"}
+{"level":"info","message":"🔍 DEX Routing: SOL -> USDC, amount: 1","service":"solana-order-engine","timestamp":"2025-11-21 00:35:09"}
+{"amountIn":"1","level":"info","message":"📝 Order created: dda37a14-c1db-41ce-9bb9-2e6b13858d11","orderId":"dda37a14-c1db-41ce-9bb9-2e6b13858d11","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:35:09","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"data":{"errorMessage":"simulated"},"level":"info","message":"🔄 Order status updated: dda37a14-c1db-41ce-9bb9-2e6b13858d11 -> failed","orderId":"dda37a14-c1db-41ce-9bb9-2e6b13858d11","service":"solana-order-engine","status":"failed","timestamp":"2025-11-21 00:35:09"}
+{"level":"info","message":"📊 Best route: RAYDIUM - Output: 180.376189 USDC (0.43% improvement)","service":"solana-order-engine","timestamp":"2025-11-21 00:35:09"}
+{"amountIn":"1","level":"info","message":"📝 Order created: 0e867427-3ed5-4338-8dc5-fe24e6e781b2","orderId":"0e867427-3ed5-4338-8dc5-fe24e6e781b2","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:35:09","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"amountIn":"2","level":"info","message":"📝 Order created: 7b9d3cfd-4dce-464d-a45f-5294cebed178","orderId":"7b9d3cfd-4dce-464d-a45f-5294cebed178","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:35:09","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"level":"info","message":"🚫 Order cancelled: 7b9d3cfd-4dce-464d-a45f-5294cebed178","service":"solana-order-engine","timestamp":"2025-11-21 00:35:09"}
+{"amountIn":"1","level":"info","message":"📝 Order created: e5fdc614-49c7-42c2-b799-bc3893c8182a","orderId":"e5fdc614-49c7-42c2-b799-bc3893c8182a","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:35:09","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"data":{"executedAt":"2025-11-20T19:05:09.876Z"},"level":"info","message":"🔄 Order status updated: e5fdc614-49c7-42c2-b799-bc3893c8182a -> confirmed","orderId":"e5fdc614-49c7-42c2-b799-bc3893c8182a","service":"solana-order-engine","status":"confirmed","timestamp":"2025-11-21 00:35:09"}
+{"amountIn":"1","level":"info","message":"📝 Order created: cd4d554c-e945-4256-85b3-fde1b8e72433","orderId":"cd4d554c-e945-4256-85b3-fde1b8e72433","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:35:09","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"data":{"errorMessage":"error"},"level":"info","message":"🔄 Order status updated: cd4d554c-e945-4256-85b3-fde1b8e72433 -> failed","orderId":"cd4d554c-e945-4256-85b3-fde1b8e72433","service":"solana-order-engine","status":"failed","timestamp":"2025-11-21 00:35:09"}
+{"amountIn":"1","level":"info","message":"📝 Order created: efd5f2c7-22ff-4a97-ab10-210e8bfca2d9","orderId":"efd5f2c7-22ff-4a97-ab10-210e8bfca2d9","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:35:09","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"level":"info","message":"✅ Swap executed successfully: 7kCxWbmcD1zvq68L6LICGP54bY97EOMFN0UxcHYc5yWCCEbCMu10ZOenRL3h9I8HDytSzglm2Yton1UP0QqQq7zj","service":"solana-order-engine","timestamp":"2025-11-21 00:35:12"}
+{"level":"info","message":"📈 Output: 99.965707 USDC","service":"solana-order-engine","timestamp":"2025-11-21 00:35:12"}
+{"amountIn":"1","level":"info","message":"📝 Order created: 4c03aeb2-efd3-466e-a0e5-37be646c5fc2","orderId":"4c03aeb2-efd3-466e-a0e5-37be646c5fc2","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:44:04","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"data":{"executedAt":"2025-11-20T19:14:04.980Z"},"level":"info","message":"🔄 Order status updated: 4c03aeb2-efd3-466e-a0e5-37be646c5fc2 -> confirmed","orderId":"4c03aeb2-efd3-466e-a0e5-37be646c5fc2","service":"solana-order-engine","status":"confirmed","timestamp":"2025-11-21 00:44:04"}
+{"amountIn":"1","level":"info","message":"📝 Order created: 9bcea98b-9c8f-416f-970a-8643a9d4f183","orderId":"9bcea98b-9c8f-416f-970a-8643a9d4f183","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:44:04","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"data":{"errorMessage":"error"},"level":"info","message":"🔄 Order status updated: 9bcea98b-9c8f-416f-970a-8643a9d4f183 -> failed","orderId":"9bcea98b-9c8f-416f-970a-8643a9d4f183","service":"solana-order-engine","status":"failed","timestamp":"2025-11-21 00:44:04"}
+{"level":"info","message":"🔍 DEX Routing: SOL -> USDC, amount: 1","service":"solana-order-engine","timestamp":"2025-11-21 00:44:05"}
+{"level":"info","message":"📊 Best route: RAYDIUM - Output: 179.990958 USDC (0.21% improvement)","service":"solana-order-engine","timestamp":"2025-11-21 00:44:05"}
+{"level":"info","message":"🔄 Executing RAYDIUM swap for order o1","service":"solana-order-engine","timestamp":"2025-11-21 00:44:05"}
+{"amountIn":"1","level":"info","message":"📝 Order created: ee794794-4c23-490b-bd82-b86cf0c11863","orderId":"ee794794-4c23-490b-bd82-b86cf0c11863","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:44:05","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"data":{"errorMessage":"simulated"},"level":"info","message":"🔄 Order status updated: ee794794-4c23-490b-bd82-b86cf0c11863 -> failed","orderId":"ee794794-4c23-490b-bd82-b86cf0c11863","service":"solana-order-engine","status":"failed","timestamp":"2025-11-21 00:44:05"}
+{"amountIn":"2","level":"info","message":"📝 Order created: d0790f05-8cb4-4591-a785-537c80d4f42a","orderId":"d0790f05-8cb4-4591-a785-537c80d4f42a","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:44:06","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"level":"info","message":"🚫 Order cancelled: d0790f05-8cb4-4591-a785-537c80d4f42a","service":"solana-order-engine","timestamp":"2025-11-21 00:44:06"}
+{"amountIn":"1.0","level":"info","message":"📝 Order created: c376e364-cadd-4ba1-a3e2-eb05ea18f694","orderId":"c376e364-cadd-4ba1-a3e2-eb05ea18f694","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:44:06","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"amountIn":"1","level":"info","message":"📝 Order created: 49c32d0b-76d8-40b7-a0e9-833e2da19c77","orderId":"49c32d0b-76d8-40b7-a0e9-833e2da19c77","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:44:06","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"amountIn":"1","level":"info","message":"📝 Order created: 45fd0ef3-a476-411b-9029-2f2fbdb69a28","orderId":"45fd0ef3-a476-411b-9029-2f2fbdb69a28","service":"solana-order-engine","side":"buy","timestamp":"2025-11-21 00:44:06","tokenIn":"SOL","tokenOut":"USDC","type":"market"}
+{"level":"info","message":"🔍 DEX Routing: SOL -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-21 00:44:06"}
+{"level":"info","message":"📊 Best route: RAYDIUM - Output: 18078.373022 USDC (0.34% improvement)","service":"solana-order-engine","timestamp":"2025-11-21 00:44:06"}
+{"level":"info","message":"🔍 DEX Routing: INVALID -> USDC, amount: 100","service":"solana-order-engine","timestamp":"2025-11-21 00:44:06"}
+{"level":"info","message":"📊 Best route: METEORA - Output: 6803.320576 USDC (98.44% improvement)","service":"solana-order-engine","timestamp":"2025-11-21 00:44:06"}
+{"level":"info","message":"✅ Swap executed successfully: KPmcP04txCKsLIT8W8vlRxDx5f0mELPEwrbkpDTwBdq45mOK7kb8ccETyjGxjw80jcu3C4P9oXcpeNFmq6Hd2Ms4","service":"solana-order-engine","timestamp":"2025-11-21 00:44:07"}
+{"level":"info","message":"📈 Output: 99.915362 USDC","service":"solana-order-engine","timestamp":"2025-11-21 00:44:07"}

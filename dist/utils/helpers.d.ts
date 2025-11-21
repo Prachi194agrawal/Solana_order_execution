@@ -1,0 +1,13 @@
+export declare function isValidPublicKey(address: string): boolean;
+export declare function isValidAmount(amount: string): boolean;
+export declare function formatTokenAmount(amount: string | number, decimals?: number): string;
+export declare function toTokenUnits(amount: string | number, decimals?: number): string;
+export declare function fromTokenUnits(amount: string | number, decimals?: number): string;
+export declare function calculatePriceImpact(expectedOutput: number, actualOutput: number): number;
+export declare function applySlippage(amount: number, slippagePercent: number): number;
+export declare function generateTransactionSignature(): string;
+export declare function sleep(ms: number): Promise<void>;
+export declare function retryWithBackoff<T>(fn: () => Promise<T>, maxRetries?: number, baseDelay?: number): Promise<T>;
+export declare function validateOrderRequest(order: any): string[];
+export declare function truncateString(str: string, maxLength?: number): string;
+export declare function getTimeElapsed(startTime: Date): string;

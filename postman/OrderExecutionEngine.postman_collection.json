@@ -1,0 +1,20 @@
+{
+  "info": {
+    "name": "Solana Order Execution Engine",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Collection covering order creation, streaming, status, metrics, failures, cancellation"
+  },
+  "item": [
+    {"name": "Health","request": {"method": "GET","url": {"raw": "{{baseUrl}}/api/orders/health","host": ["{{baseUrl}}"],"path": ["api","orders","health"]}}},
+    {"name": "Create Market Order","request": {"method": "POST","header": [{"key": "Content-Type","value": "application/json"}],"body": {"mode": "raw","raw": "{\n  \"type\": \"market\",\n  \"side\": \"buy\",\n  \"tokenIn\": {\"mint\": \"So111...\", \"symbol\": \"SOL\", \"decimals\": 9},\n  \"tokenOut\": {\"mint\": \"EPjF...\", \"symbol\": \"USDC\", \"decimals\": 6},\n  \"amountIn\": \"1\",\n  \"walletAddress\": \"demo-wallet\",\n  \"slippage\": 0.5\n}"},"url": {"raw": "{{baseUrl}}/api/orders/execute","host": ["{{baseUrl}}"],"path": ["api","orders","execute"]}}},
+    {"name": "Order Status","request": {"method": "GET","url": {"raw": "{{baseUrl}}/api/orders/{{orderId}}","host": ["{{baseUrl}}"],"path": ["api","orders","{{orderId}}"]}}},
+    {"name": "List Orders","request": {"method": "GET","url": {"raw": "{{baseUrl}}/api/orders?limit=50","host": ["{{baseUrl}}"],"path": ["api","orders"],"query":[{"key":"limit","value":"50"}]}}},
+    {"name": "Cancel Order","request": {"method": "DELETE","url": {"raw": "{{baseUrl}}/api/orders/{{orderId}}","host": ["{{baseUrl}}"],"path": ["api","orders","{{orderId}}"]}}},
+    {"name": "System Metrics","request": {"method": "GET","url": {"raw": "{{baseUrl}}/api/orders/system/metrics","host": ["{{baseUrl}}"],"path": ["api","orders","system","metrics"]}}},
+    {"name": "Failure Analytics","request": {"method": "GET","url": {"raw": "{{baseUrl}}/api/orders/system/failures","host": ["{{baseUrl}}"],"path": ["api","orders","system","failures"]}}}
+  ],
+  "variable": [
+    {"key": "baseUrl", "value": "http://localhost:3000"},
+    {"key": "orderId", "value": ""}
+  ]
+}
